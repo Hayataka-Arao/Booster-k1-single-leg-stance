@@ -1,0 +1,4 @@
+# Windowsで編集しても実機（Linux）で動くように改行をLFに固定
+* text=auto eol=lf
+*.png binary
+*.jpg binary
